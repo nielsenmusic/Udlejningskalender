@@ -4,11 +4,11 @@ PRODID:-//RentalSyncAgent//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Master Rental Calendar
-X-WR-CALDESC:Auto-generated merged calendar. Last updated: 2026-12-06T16:06:46Z
+X-WR-CALDESC:Auto-generated merged calendar. Last updated: 2026-12-07T20:28:33Z
 BEGIN:VEVENT
-UID:7f662ec65913-eeaa63d484dd2b2315fb83a7d51efb1f@airbnb.com
-DTSTART;VALUE=DATE:20271206
-DTEND;VALUE=DATE:20271207
+UID:7f662ec65913-afda4dc3ca04c68cbab521eab0b2749d@airbnb.com
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Airbnb (Not available)
 DESCRIPTION:Synced from Airbnb by RentalSyncAgent
 END:VEVENT
