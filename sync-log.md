@@ -1662,3 +1662,9 @@
 
 ## 2026-12-10 23:43 UTC
 ✅ Sync check passed — calendars are in sync.
+
+## 2026-12-12 00:07 UTC
+⚠️ **Sync discrepancy detected** — 1 issue(s) found:
+   - Booked on **Airbnb** but NOT blocked on Booking.com: 2027-12-12
+   Master calendar updated with all blocked dates.
+
