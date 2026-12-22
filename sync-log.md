@@ -1728,3 +1728,9 @@
    - Booked on **Airbnb** but NOT blocked on Booking.com: 2026-12-19 → 2027-12-21
    Master calendar updated with all blocked dates.
 
+
+## 2026-12-22 14:46 UTC
+⚠️ **Sync discrepancy detected** — 1 issue(s) found:
+   - Booked on **Airbnb** but NOT blocked on Booking.com: 2026-12-20 → 2027-12-22
+   Master calendar updated with all blocked dates.
+
